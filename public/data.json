@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T04:20:11.898Z",
+  "lastUpdated": "2026-11-30T15:46:08.417Z",
   "cards": [
     {
       "id": "card_1",
@@ -1310,13 +1310,13 @@
         },
         {
           "date": "2026-11-30",
-          "price": 53.83
+          "price": 52
         }
       ],
       "name": "SabeRLighT- (Holo) 2025",
       "market_hash_name": "Holo Saberlight Player Sticker - TI 2025",
-      "priceChange": 0,
-      "currentPrice": 53.83,
+      "priceChange": -1.83,
+      "currentPrice": 52,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpdW7-lXmWBjjjdmxr3QJvqD2PvIjI_XAW2PHlrd3s-cxH3nixk8itWyEm96vdyiWbVApCMdwE-QJsRW5lcqnab1KtUMlxw",
       "sellListings": 6,
       "soldLast24h": 0
