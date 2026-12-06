@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:32:50.717Z",
+  "lastUpdated": "2026-12-06T01:10:07.091Z",
   "cards": [
     {
       "id": "card_1",
@@ -8,10 +8,6 @@
       "currentPrice": 2.49,
       "priceChange": 0,
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 2.46
-        },
         {
           "date": "2026-11-07",
           "price": 2.46
@@ -126,6 +122,10 @@
         },
         {
           "date": "2026-12-05",
+          "price": 2.49
+        },
+        {
+          "date": "2026-12-06",
           "price": 2.49
         }
       ],
@@ -141,10 +141,6 @@
       "priceChange": 0,
       "history": [
         {
-          "date": "2026-11-06",
-          "price": 2.46
-        },
-        {
           "date": "2026-11-07",
           "price": 2.46
         },
@@ -259,6 +255,10 @@
         {
           "date": "2026-12-05",
           "price": 2.49
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2.49
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -272,10 +272,6 @@
       "currentPrice": 8.73,
       "priceChange": 0,
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 19.98
-        },
         {
           "date": "2026-11-07",
           "price": 18.7
@@ -391,6 +387,10 @@
         {
           "date": "2026-12-05",
           "price": 8.73
+        },
+        {
+          "date": "2026-12-06",
+          "price": 8.73
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -404,10 +404,6 @@
       "currentPrice": 91.59,
       "priceChange": 0,
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 92.4
-        },
         {
           "date": "2026-11-07",
           "price": 92.36
@@ -523,6 +519,10 @@
         {
           "date": "2026-12-05",
           "price": 91.59
+        },
+        {
+          "date": "2026-12-06",
+          "price": 91.59
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -532,10 +532,6 @@
     {
       "id": "card_5",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 2.46
-        },
         {
           "date": "2026-11-07",
           "price": 2.46
@@ -650,6 +646,10 @@
         },
         {
           "date": "2026-12-05",
+          "price": 2.49
+        },
+        {
+          "date": "2026-12-06",
           "price": 2.49
         }
       ],
@@ -665,10 +665,6 @@
       "id": "card_6",
       "history": [
         {
-          "date": "2026-11-06",
-          "price": 2.46
-        },
-        {
           "date": "2026-11-07",
           "price": 2.46
         },
@@ -783,6 +779,10 @@
         {
           "date": "2026-12-05",
           "price": 2.49
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2.49
         }
       ],
       "name": "SabeRLighT- (Glitter) 2023",
@@ -796,10 +796,6 @@
     {
       "id": "card_7",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 6.02
-        },
         {
           "date": "2026-11-07",
           "price": 6.21
@@ -915,6 +911,10 @@
         {
           "date": "2026-12-05",
           "price": 6.35
+        },
+        {
+          "date": "2026-12-06",
+          "price": 6.35
         }
       ],
       "name": "SabeRLighT- (Holo) 2023",
@@ -928,10 +928,6 @@
     {
       "id": "card_8",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 100
-        },
         {
           "date": "2026-11-07",
           "price": 100
@@ -1047,6 +1043,10 @@
         {
           "date": "2026-12-05",
           "price": 103.35
+        },
+        {
+          "date": "2026-12-06",
+          "price": 103.35
         }
       ],
       "name": "SabeRLighT- (Gold) 2023",
@@ -1060,10 +1060,6 @@
     {
       "id": "card_9",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 2.46
-        },
         {
           "date": "2026-11-07",
           "price": 2.46
@@ -1179,6 +1175,10 @@
         {
           "date": "2026-12-05",
           "price": 2.49
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2.49
         }
       ],
       "name": "SabeRLighT- (Normal) 2025",
@@ -1192,10 +1192,6 @@
     {
       "id": "card_10",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 61.04
-        },
         {
           "date": "2026-11-07",
           "price": 61.37
@@ -1311,6 +1307,10 @@
         {
           "date": "2026-12-05",
           "price": 52
+        },
+        {
+          "date": "2026-12-06",
+          "price": 52
         }
       ],
       "name": "SabeRLighT- (Holo) 2025",
@@ -1324,10 +1324,6 @@
     {
       "id": "card_11",
       "history": [
-        {
-          "date": "2026-11-06",
-          "price": 304.12
-        },
         {
           "date": "2026-11-07",
           "price": 305.17
@@ -1442,6 +1438,10 @@
         },
         {
           "date": "2026-12-05",
+          "price": 309.75
+        },
+        {
+          "date": "2026-12-06",
           "price": 309.75
         }
       ],
