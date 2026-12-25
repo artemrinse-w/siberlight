@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T07:07:30.516Z",
+  "lastUpdated": "2026-12-25T14:43:07.014Z",
   "cards": [
     {
       "id": "card_1",
@@ -269,8 +269,8 @@
       "id": "card_3",
       "name": "SabeRLighT- (Holo) 2022",
       "market_hash_name": "Holo SabeRLighT- Player Sticker - TI 2022",
-      "currentPrice": 7.6,
-      "priceChange": 0,
+      "currentPrice": 7.56,
+      "priceChange": -0.04,
       "history": [
         {
           "date": "2026-11-26",
@@ -390,7 +390,7 @@
         },
         {
           "date": "2026-12-25",
-          "price": 7.6
+          "price": 7.56
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
