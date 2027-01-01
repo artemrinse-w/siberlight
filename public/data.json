@@ -1,17 +1,13 @@
 {
-  "lastUpdated": "2026-12-31T19:01:00.608Z",
+  "lastUpdated": "2027-01-01T00:13:54.669Z",
   "cards": [
     {
       "id": "card_1",
       "name": "SabeRLighT- (Normal) 2022",
       "market_hash_name": "SabeRLighT- Player Sticker - TI 2022",
-      "currentPrice": 2.49,
-      "priceChange": 0,
+      "currentPrice": 2.52,
+      "priceChange": 0.03,
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 2.49
-        },
         {
           "date": "2026-12-03",
           "price": 2.49
@@ -127,6 +123,10 @@
         {
           "date": "2026-12-31",
           "price": 2.49
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.52
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -137,13 +137,9 @@
       "id": "card_2",
       "name": "SabeRLighT- (Glitter) 2022",
       "market_hash_name": "Glitter SabeRLighT- Player Sticker - TI 2022",
-      "currentPrice": 2.49,
-      "priceChange": 0,
+      "currentPrice": 2.52,
+      "priceChange": 0.03,
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 2.49
-        },
         {
           "date": "2026-12-03",
           "price": 2.49
@@ -259,6 +255,10 @@
         {
           "date": "2026-12-31",
           "price": 2.49
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.52
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -269,13 +269,9 @@
       "id": "card_3",
       "name": "SabeRLighT- (Holo) 2022",
       "market_hash_name": "Holo SabeRLighT- Player Sticker - TI 2022",
-      "currentPrice": 2.59,
-      "priceChange": 0,
+      "currentPrice": 2.61,
+      "priceChange": 0.02,
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 9.52
-        },
         {
           "date": "2026-12-03",
           "price": 8.93
@@ -391,6 +387,10 @@
         {
           "date": "2026-12-31",
           "price": 2.59
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.61
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -404,10 +404,6 @@
       "currentPrice": 91.58,
       "priceChange": 0,
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 92.49
-        },
         {
           "date": "2026-12-03",
           "price": 92.65
@@ -523,6 +519,10 @@
         {
           "date": "2026-12-31",
           "price": 91.58
+        },
+        {
+          "date": "2027-01-01",
+          "price": 91.58
         }
       ],
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKosjk5lj-RA_i0ceyq3AKvar4PuppdKjGCzXDw7p1sbZtHX7jl0p_5G3Snt36dy6eOFchWZomTOQPshS7jJS5YGR4HVcQ",
@@ -533,10 +533,6 @@
       "id": "card_5",
       "history": [
         {
-          "date": "2026-12-02",
-          "price": 2.49
-        },
-        {
           "date": "2026-12-03",
           "price": 2.49
         },
@@ -651,12 +647,16 @@
         {
           "date": "2026-12-31",
           "price": 2.49
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.52
         }
       ],
       "name": "SabeRLighT- (Normal) 2023",
       "market_hash_name": "SaberLight Player Sticker - TI 2023",
-      "priceChange": 0,
-      "currentPrice": 2.49,
+      "priceChange": 0.03,
+      "currentPrice": 2.52,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpde7-lXmWBjjjdmxr3QJvqD2PvIjIaHLCmGVkuwl4eQ-GC21kU51sjuBzdysc3LBalIoW5AkF7YCsBjrkMqnab2TK-HAgQ",
       "sellListings": 417,
       "soldLast24h": 0
@@ -665,10 +665,6 @@
       "id": "card_6",
       "history": [
         {
-          "date": "2026-12-02",
-          "price": 2.49
-        },
-        {
           "date": "2026-12-03",
           "price": 2.49
         },
@@ -783,12 +779,16 @@
         {
           "date": "2026-12-31",
           "price": 2.49
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.52
         }
       ],
       "name": "SabeRLighT- (Glitter) 2023",
       "market_hash_name": "Glitter SaberLight Player Sticker - TI 2023",
-      "priceChange": 0,
-      "currentPrice": 2.49,
+      "priceChange": 0.03,
+      "currentPrice": 2.52,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpde7-lXmWBjjjdmxr3QJvqD2PvIjIaHLCmGVkuwl4eQ-GC21kU51sjuBzdysc3LBalIoW5AkF7YCsBjrkMqnab2TK-HAgQ",
       "sellListings": 54,
       "soldLast24h": 0
@@ -796,10 +796,6 @@
     {
       "id": "card_7",
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 6.34
-        },
         {
           "date": "2026-12-03",
           "price": 6.34
@@ -915,12 +911,16 @@
         {
           "date": "2026-12-31",
           "price": 6.35
+        },
+        {
+          "date": "2027-01-01",
+          "price": 6.37
         }
       ],
       "name": "SabeRLighT- (Holo) 2023",
       "market_hash_name": "Holo SaberLight Player Sticker - TI 2023",
-      "priceChange": 0,
-      "currentPrice": 6.35,
+      "priceChange": 0.02,
+      "currentPrice": 6.37,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpde7-lXmWBjjjdmxr3QJvqD2PvIjIaHLCmGVkuwl4eQ-GC21kU51sjuBzdysc3LBalIoW5AkF7YCsBjrkMqnab2TK-HAgQ",
       "sellListings": 31,
       "soldLast24h": 0
@@ -928,10 +928,6 @@
     {
       "id": "card_8",
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 103.5
-        },
         {
           "date": "2026-12-03",
           "price": 103.5
@@ -1047,6 +1043,10 @@
         {
           "date": "2026-12-31",
           "price": 101
+        },
+        {
+          "date": "2027-01-01",
+          "price": 101
         }
       ],
       "name": "SabeRLighT- (Gold) 2023",
@@ -1060,10 +1060,6 @@
     {
       "id": "card_9",
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 2.49
-        },
         {
           "date": "2026-12-03",
           "price": 2.49
@@ -1179,12 +1175,16 @@
         {
           "date": "2026-12-31",
           "price": 2.52
+        },
+        {
+          "date": "2027-01-01",
+          "price": 2.54
         }
       ],
       "name": "SabeRLighT- (Normal) 2025",
       "market_hash_name": "Saberlight Player Sticker - TI 2025",
-      "priceChange": 0,
-      "currentPrice": 2.52,
+      "priceChange": 0.02,
+      "currentPrice": 2.54,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpdW7-lXmWBjjjdmxr3QJvqD2PvIjI_XAW2PHlrd3s-cxH3nixk8itWyEm96vdyiWbVApCMdwE-QJsRW5lcqnab1KtUMlxw",
       "sellListings": 38,
       "soldLast24h": 0
@@ -1192,10 +1192,6 @@
     {
       "id": "card_10",
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 52
-        },
         {
           "date": "2026-12-03",
           "price": 52
@@ -1311,12 +1307,16 @@
         {
           "date": "2026-12-31",
           "price": 12.96
+        },
+        {
+          "date": "2027-01-01",
+          "price": 13.05
         }
       ],
       "name": "SabeRLighT- (Holo) 2025",
       "market_hash_name": "Holo Saberlight Player Sticker - TI 2025",
-      "priceChange": 0,
-      "currentPrice": 12.96,
+      "priceChange": 0.09,
+      "currentPrice": 13.05,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpdW7-lXmWBjjjdmxr3QJvqD2PvIjI_XAW2PHlrd3s-cxH3nixk8itWyEm96vdyiWbVApCMdwE-QJsRW5lcqnab1KtUMlxw",
       "sellListings": 6,
       "soldLast24h": 0
@@ -1324,10 +1324,6 @@
     {
       "id": "card_11",
       "history": [
-        {
-          "date": "2026-12-02",
-          "price": 308.85
-        },
         {
           "date": "2026-12-03",
           "price": 309.78
@@ -1443,14 +1439,18 @@
         {
           "date": "2026-12-31",
           "price": 311.35
+        },
+        {
+          "date": "2027-01-01",
+          "price": 313.29
         }
       ],
       "name": "SabeRLighT- (Gold) 2025",
       "market_hash_name": "Gold Saberlight Player Sticker - TI 2025",
       "sellListings": 1,
       "icon_url": "i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttydbPaERSR0WqmuqKgQfUYS42ES-RPPa14WyMHqE6lhKpdW7-lXmWBjjjdmxr3QJvqD2PvIjI_XAW2PHlrd3s-cxH3nixk8itWyEm96vdyiWbVApCMdwE-QJsRW5lcqnab1KtUMlxw",
-      "priceChange": 0,
-      "currentPrice": 311.35,
+      "priceChange": 1.94,
+      "currentPrice": 313.29,
       "soldLast24h": 0
     }
   ]
